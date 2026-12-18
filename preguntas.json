@@ -1,0 +1,438 @@
+[
+  {
+    "id": 1,
+    "question": "¿Qué es la enseñanza?",
+    "options": [
+      "proceso exclusivo de la evaluación del estudiante",
+      "proceso por el cual se transmiten conocimientos y se facilita su adquisición",
+      "Una actividad donde el alumno trabaja sin orientación",
+      "Una actividad basada únicamente en memorizar información"
+    ],
+    "correct": 1
+  },
+  {
+    "id": 2,
+    "question": "¿Qué significa la planeación dentro del proceso de enseñanza?",
+    "options": [
+      "Estructurar la clase con elementos clave que ayuden al aprendizaje",
+      "Medir cuanto aprendió el estudiante",
+      "Realizar las actividades durante la clase",
+      "Modificar la conducta mediante castigos"
+    ],
+    "correct": 0
+  },
+  {
+    "id": 3,
+    "question": "¿Que hace el estudiante durante el proceso de enseñanza?",
+    "options": [
+      "Transmite conocimientos",
+      "Aplica castigos para modificar conductas",
+      "Adquiere, procesa, participa y genera actitud",
+      "Organiza exclusivamente la planeación"
+    ],
+    "correct": 2
+  },
+  {
+    "id": 4,
+    "question": "¿cuál es la función principal del docente?",
+    "options": [
+      "Solo evalúa resultados",
+      "Guiar, apoyar, participar y favorecer el desarrollo",
+      "Transmitir información sin apoyar",
+      "Dejar que el estudiante aprenda sin orientación"
+    ],
+    "correct": 1
+  },
+  {
+    "id": 5,
+    "question": "¿Qué elementos forman parte den contenido de enseñanza?",
+    "options": [
+      "Temas, practicas, habilidades y conocimientos",
+      "Planeación, ejecución y evaluación",
+      "Docente, estudiante y salón",
+      "Estímulos, castigos y premios"
+    ],
+    "correct": 0
+  },
+  {
+    "id": 6,
+    "question": "¿Qué significa la planeación dentro del proceso de enseñanza?",
+    "options": [
+      "Estructurar la clase con elementos clave que ayuden al aprendizaje",
+      "Medir cuento aprendió el estudiante",
+      "Realizar las actividades durante la clase",
+      "Modificar la conducta mediante castigos"
+    ],
+    "correct": 0
+  },
+  {
+    "id": 7,
+    "question": "¿según el constructivismo, el alumno construye por si solo su conocimiento y aprende mediante andamiajes?",
+    "options": [
+      "Verdadero",
+      "Falso"
+    ],
+    "correct": 0
+  },
+  {
+    "id": 8,
+    "question": "el cognitivismo consiste en enseñar mediante estímulos y castigos para modificar la conducta?",
+    "options": [
+      "Verdadero",
+      "Falso"
+    ],
+    "correct": 1
+  },
+  {
+    "id": 9,
+    "question": "Una maestra acompaña a sus alumnos, resuelve dudas y los orienta durante una actividad. ¿Qué función está desempeñando?",
+    "options": [
+      "Guiar y apoyar",
+      "Aplicar castigos",
+      "Evaluar únicamente",
+      "Transmitir contenidos sin participación"
+    ],
+    "correct": 0
+  },
+  {
+    "id": 10,
+    "question": "Si el docente comienza a realizar las actividades que preparo previamente ¿ en qué etapa se encuentra?",
+    "options": [
+      "Evaluación",
+      "Ejecución",
+      "Planeación",
+      "Cognitivismo"
+    ],
+    "correct": 1
+  },
+  {
+    "id": 11,
+    "question": "¿Que caracteriza principalmente al rol del instructor?",
+    "options": [
+      "Desarrollo holístico integral, y empoderamiento",
+      "Enseñar, capacitar, refuerza habilidades y genera competencias rápido",
+      "Guiar valores académicos a largo plazo",
+      "Administrar recompensas escolares"
+    ],
+    "correct": 1
+  },
+  {
+    "id": 12,
+    "question": "Cual es el enfoque principal del formador?",
+    "options": [
+      "Capacitación rápida centrada en destrezas mecánicas",
+      "Formador holístico, habilidades personales y cognitivas",
+      "Medición de conocimientos mediante exámenes teorícos",
+      "Elaboración del decálogo del docente"
+    ],
+    "correct": 1
+  },
+  {
+    "id": 13,
+    "question": "¿Cuál es la función principal del docente?",
+    "options": [
+      "Enseñar y capacitar de manera rápida",
+      "Guiar aprendizajes académicos, conocimientos, valores y habilidades sociales",
+      "Actuar únicamente como coach de desarrollo personal",
+      "Diseñar bitácoras de evaluación mensual"
+    ],
+    "correct": 1
+  },
+  {
+    "id": 14,
+    "question": "¿Qué es la didáctica?",
+    "options": [
+      "Proceso en el cual se imparte el desarrollo de una clase efectiva",
+      "La evaluación estrictamente cuantitativa de conocimientos",
+      "El espacio físico donde se desarrolla la enseñanza",
+      "La transmisión de símbolos únicamente por la voz"
+    ],
+    "correct": 0
+  },
+  {
+    "id": 15,
+    "question": "¿Como se define la comunicación verbal?",
+    "options": [
+      "Transmitir un mensaje por medio del cuerpo o material",
+      "La transmisión de símbolos a través de la voz y la escritura",
+      "Gestos actos y ademanes para comunicar un mensaje",
+      "La distancia física que ocupas con los estudiantes"
+    ],
+    "correct": 1
+  },
+  {
+    "id": 16,
+    "question": "¿Qué componente comprende la comunicación no verbal?",
+    "options": [
+      "Clases magistrales y exposición didáctica",
+      "Planeación y necesidades educativas especiales",
+      "Kinesia (gestos, actos y ademanes) y proxémica (distancia y acercamiento)",
+      "Simplificación de temas y objetivos comunes"
+    ],
+    "correct": 2
+  },
+  {
+    "id": 17,
+    "question": "¿En qué consiste la microenseñanza?",
+    "options": [
+      "Simplificar una clase en temas cortos",
+      "Evaluar el impacto en las emociones en el aula",
+      "El desarrollo de aprendizajes mediante la interacción",
+      "Asignar tareas a grupos masivos sin mediación del docente"
+    ],
+    "correct": 0
+  },
+  {
+    "id": 18,
+    "question": "¿Cuál es el enfoque principal del trabajo grupal?",
+    "options": [
+      "La transmisión de símbolos a través de la voz y la escritura",
+      "El desarrollo de aprendizajes mediante la interacción social y objetivos en común",
+      "Clases magistrales basadas en exposición individual",
+      "el acercamiento físico individual con cada estudiante"
+    ],
+    "correct": 1
+  },
+  {
+    "id": 19,
+    "question": "¿Cuál es la diferencia entre aprendizaje colaborativo y aprendizaje cooperativo?",
+    "options": [
+      "El colaborativo se realiza de 5 a 10 min el cooperativo dura todo el curso",
+      "El colaborativo se asignan tareas en grupo para cumplir un objetivo, en el cooperativo el docente genera roles y cada quien aporta lo que le toca",
+      "El colaborativo es solo kinesia, en cooperativo es proxémico",
+      "El colaborativo es de dimensión física, el cooperativo es de dimensión psico-afectiva"
+    ],
+    "correct": 1
+  },
+  {
+    "id": 20,
+    "question": "¿Que es un ambiente de aprendizaje?",
+    "options": [
+      "El proceso de planeación y de recursos prácticos",
+      "El espacio donde se desarrolla la enseñanza",
+      "la microenseñanza aplicada en sesiones cortas",
+      "La evaluación exclusiva de la conducta del alumno"
+    ],
+    "correct": 1
+  },
+  {
+    "id": 21,
+    "question": "¿Qué abarca la dimensión física y la dimensión psico-afectiva?",
+    "options": [
+      "Objetos y contexto donde se desarrolle y el impacto de las emociones",
+      "Comunicación verbal y no verbal",
+      "Recursos dinámicos, prácticos y actividades",
+      "El rol del docente y rol de alumno en exposición"
+    ],
+    "correct": 0
+  },
+  {
+    "id": 22,
+    "question": "¿Que forma parte de un adicional en las habilidades didácticas?",
+    "options": [
+      "Clases magistrales, exposición y aplicación",
+      "Kinesia, proxémica y microenseñanza",
+      "Planeación, necesidades educativas, manejo de conocimientos",
+      "Dimensión física, dimensión afectiva y objetivos en común"
+    ],
+    "correct": 2
+  },
+  {
+    "id": 23,
+    "question": "¿En qué entornos o niveles se utiliza la clase magistral?",
+    "options": [
+      "Educación inicial y preescolar",
+      "Escuelas, universidades",
+      "En capacitación laborales informales",
+      "En actividades recreativas al aire libre"
+    ],
+    "correct": 1
+  },
+  {
+    "id": 24,
+    "question": "¿Cuáles son las funciones principales del rol docente",
+    "options": [
+      "Escuchar sin intervenir y dejar que los alumnos dirijan",
+      "Explicar los contenidos, organizar la información, resolver dudas y dirigir la clase",
+      "Únicamente tomar notas del desempeño de los estudiantes sin participar",
+      "Organizar debates sin proporcionar contenidos ni explicaciones"
+    ],
+    "correct": 1
+  },
+  {
+    "id": 25,
+    "question": "¿Que se espera que haga el alumno cuando no comprende algún concepto?",
+    "options": [
+      "Ignorar el contenido y continuar tomando notas",
+      "Preguntar sus dudas y aprender sus contenidos",
+      "Esperar hasta el final del curso para preguntar sus dudas",
+      "Abandonar la toma de apuntes durante la clase"
+    ],
+    "correct": 1
+  },
+  {
+    "id": 26,
+    "question": "¿Qué característica de la evaluación asegura que realmente se mida lo que pretende medir, evitando que ¨no sirva¨ sino ayuda al objetivo?",
+    "options": [
+      "Confiabilidad",
+      "Validez",
+      "Objetividad",
+      "Autenticidad"
+    ],
+    "correct": 1
+  },
+  {
+    "id": 27,
+    "question": "¿Cuándo un instrumento de evaluación arroja resultados consistentes, independiente de quien lo aplique y con quien se utilice, cumple con la:",
+    "options": [
+      "Subjetividad",
+      "Validez del contenido",
+      "Confiabilidad",
+      "Evaluación sumativa"
+    ],
+    "correct": 2
+  },
+  {
+    "id": 28,
+    "question": "en el proceso de evaluación. ¿Cuál es la diferencia clave entre la medición y la valoración?",
+    "options": [
+      "La medición es cuantitativa y la valoración es cualitativa",
+      "La medición aporta datos y valores cuantitativos, mientras que la valoración aporta juicios cualitativos",
+      "La medición solo ocurre al final del curso y la valoración al inicio",
+      "No hay diferencia ambos términos son sinónimos del proceso de calificación"
+    ],
+    "correct": 1
+  },
+  {
+    "id": 29,
+    "question": "¿Qué tipo de evaluación se realiza al inicio para conocer los conocimientos previos, habilidades, conceptos procesos de los alumnos?",
+    "options": [
+      "Evaluación sumativa",
+      "Evaluación formativa",
+      "Evaluación diagnostica",
+      "Coevaluación"
+    ],
+    "correct": 2
+  },
+  {
+    "id": 30,
+    "question": "¿La evaluación formativa se caracteriza principalmente por:",
+    "options": [
+      "Realizarse únicamente al final del curso para otorgar una calificacion definitiva",
+      "Desarrollarse durante el curso para evaluar, retroalimentar y guiar el aprendizaje del estudiante",
+      "Consistir únicamente en exámenes estandarizados y pruebas de memoria",
+      "Realizar un proceso donde solo se asignan valores cuantitativos sin retroalimentación"
+    ],
+    "correct": 1
+  },
+  {
+    "id": 31,
+    "question": "¿Cuál es el propósito central de la evaluación sumativa?",
+    "options": [
+      "Identificar conocimientos previos antes de comenzar una unidad didáctica",
+      "Realizar una evaluación final que engloba la medición mediante proyectos, exámenes o tareas para acreditar el aprendizaje",
+      "Fomentar la autocritica exclusiva de cada estudiante sobre sus destrezas",
+      "Proporcionar su retroalimentación diaria sin asignar calificaciones o puntajes"
+    ],
+    "correct": 1
+  },
+  {
+    "id": 32,
+    "question": "¿En qué consiste la autoevaluación en el contexto del aprendizaje?",
+    "options": [
+      "Un proceso los docentes evalúan a otros docentes",
+      "Un proceso en donde el propio estudiante genera su introspección, reconociendo sus habilidades y conocimientos",
+      "Una evaluación realizada exclusivamente entre compañeros de equipo",
+      "La aplicación de exámenes sorpresa por parte de la institución"
+    ],
+    "correct": 1
+  },
+  {
+    "id": 33,
+    "question": "¿Cuándo los estudiantes se evalúan entre sí, compartiendo retroalimentación sobre sus desempeños, se está aplicando la:",
+    "options": [
+      "Autoevaluación",
+      "Heteroevaluación docente",
+      "Coevaluación",
+      "Evaluación diagnostica inicial"
+    ],
+    "correct": 2
+  },
+  {
+    "id": 34,
+    "question": "¿Que define la evaluación autentica?",
+    "options": [
+      "Medir durante un único examen teórico",
+      "Medir habilidades especificas aplicadas en una acción o contexto real",
+      "Evaluar sin criterios preestablecidos ni rubricas claras",
+      "Aplicar pruebas estandarizadas idénticas para todos los niveles y edades"
+    ],
+    "correct": 1
+  },
+  {
+    "id": 35,
+    "question": "¿Para aplicar una rubrica compleja que determine niveles de logro de aprendizajes adquiridos, que requisito se destaca?",
+    "options": [
+      "Se necesitan tantas características como sean posible, por ejemplo criterios o descripciones",
+      "Debe aplicarse de forma improvisada sin previo aviso",
+      "Solo puede utilizarse en evaluación diagnostica",
+      "Debe limitarse a calificar con un único numero sin retroalimentar"
+    ],
+    "correct": 0
+  },
+  {
+    "id": 36,
+    "question": "¿Qué caracteriza a la evaluación cuantitativa?",
+    "options": [
+      "Evalúa actitudes y casos de forma subjetiva",
+      "Evaluación objetiva con números y situaciones medibles",
+      "Compara el promedio de un grupo nacional",
+      "Define conductas sin puntaje"
+    ],
+    "correct": 1
+  },
+  {
+    "id": 37,
+    "question": "¿Qué evalúa una prueba referida a la norma?",
+    "options": [
+      "Solo el estilo de aprendizaje visual",
+      "La ortografía y redacción de un ensayo",
+      "Comparación de calificaciones y promedio de grupo",
+      "Únicamente la participación de clase"
+    ],
+    "correct": 2
+  },
+  {
+    "id": 38,
+    "question": "¿Cuál es el primer paso en el diseño de instrumentos?",
+    "options": [
+      "Asignar escalas bien establecidas",
+      "Aplicar exámenes estandarizados",
+      "Redactar la tabla de especificaciones",
+      "Definir el resultado de aprendizaje"
+    ],
+    "correct": 3
+  },
+  {
+    "id": 39,
+    "question": "¿Qué incluye una tabla de especificaciones",
+    "options": [
+      "Lista de criterios redacción, vida cotidiana y estilos de aprendizaje",
+      "Promedios de exámenes PISA y CENEVAL",
+      "Calificaciones finales del semestre",
+      "Horarios de clase y asistencia"
+    ],
+    "correct": 0
+  },
+  {
+    "id": 40,
+    "question": "¿Qué implica es establecimiento de criterios de puntuación?",
+    "options": [
+      "Evaluar únicamente con base en el promedio grupal",
+      "Excluir la ortografía en la evaluación",
+      "Establecer la numeración asignada para cada criterio",
+      "Modificar el objetivo de aprendizaje final"
+    ],
+    "correct": 2
+  }
+]
